@@ -6,17 +6,17 @@
 Tenho interesse em desenvolvimento de sistemas, criação de aplicações e soluções tecnológicas. Utilizo este espaço para compartilhar meus projetos, experimentos e aprendizados ao longo da minha jornada na programação. esse é meu Instagram "[07.artur](https://www.instagram.com/07.arturz/)".
 
 
- <p align="left">
-    <a href="https://github.com/SEU_USUARIO?tab=repositories&sort=stargazers">
+  <p align="left">
+    <a href="https://github.com/arturcodei?tab=repositories&sort=stargazers">
         <img
             alt="Estrelas"
-            src="https://custom-icon-badges.demolab.com/github/stars/SEU_USUARIO?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=ESTRELAS"
+            src="https://custom-icon-badges.demolab.com/github/stars/arturcodei?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=ESTRELAS"
         />
     </a>
-    <a href="https://github.com/SEU_USUARIO?tab=followers">
+    <a href="https://github.com/arturcodei?tab=followers">
         <img
             alt="Seguidores"
-            src="https://custom-icon-badges.demolab.com/github/followers/SEU_USUARIO?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=SEGUIDORES&logoColor=white"
+            src="https://custom-icon-badges.demolab.com/github/followers/arturcodei?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=SEGUIDORES&logoColor=white"
         />
     </a>
 </p>
@@ -40,13 +40,13 @@ Tenho interesse em desenvolvimento de sistemas, criação de aplicações e solu
         align="left"
         alt="Estatísticas do GitHub"
         height="200"
-        src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+        src="https://github-readme-stats.vercel.app/api?username=arturcodei&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
     />
 
     <img
         align="left"
         alt="Linguagens mais utilizadas"
         height="200"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=2"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=arturcodei&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=2"
     />
 </p>
