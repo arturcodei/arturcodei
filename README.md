@@ -33,20 +33,3 @@ Tenho interesse em desenvolvimento de sistemas, criação de aplicações e solu
 
 ---
 
-### 📊 Estatísticas
-
-<p>
-    <img
-        align="left"
-        alt="Estatísticas do GitHub"
-        height="200"
-        src="https://github-readme-stats.vercel.app/api?username=arturcodei&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-    />
-
-    <img
-        align="left"
-        alt="Linguagens mais utilizadas"
-        height="200"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=arturcodei&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=2"
-    />
-</p>
