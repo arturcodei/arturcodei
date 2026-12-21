@@ -1,4 +1,4 @@
-# artur
+# olá sou o artur 👨‍💻
 
 **`Desenvolvedor backend`**
 
@@ -6,20 +6,6 @@ Sou estudante e entusiasta da tecnologia, apaixonado por programação e desenvo
 
 Tenho interesse em desenvolvimento de sistemas, criação de aplicações e soluções tecnológicas. Utilizo este espaço para compartilhar meus projetos, experimentos e aprendizados ao longo da minha jornada na programação. esse é meu Instagram "[07.artur](https://www.instagram.com/07.arturz/)".
 
-<p align="left">
-    <a href="https://www.youtube.com/@larissakich?sub_confirmation=1">
-        <img 
-            alt="youtube subscribers" 
-            title="Inscreva-se no meu canal" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
-        />
-    </a>
-    <a href="https://www.youtube.com/@larissakich">
-        <img 
-            alt="youtube views" 
-            title="Vizualizações no YouTube" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"
-        />
     </a> 
     <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
         <img 
