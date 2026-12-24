@@ -1,6 +1,6 @@
 # olá sou o artur 👨‍💻
 
-**`Desenvolvedor backend`**
+**`Desenvolvedor backend junior`**
 
 
 Tenho interesse em desenvolvimento de sistemas, criação de aplicações e soluções tecnológicas. Utilizo este espaço para compartilhar meus projetos, experimentos e aprendizados ao longo da minha jornada na programação. esse é meu Instagram "[07.artur](https://www.instagram.com/07.arturz/)".
