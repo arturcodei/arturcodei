@@ -26,7 +26,7 @@ Tenho interesse em desenvolvimento de sistemas, criação de aplicações e solu
 
 
 ---
-### 🤖 linguagens em aprendizado
+### 🤖 linguagens e tecnologias em aprendizado
 
 <img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
 
